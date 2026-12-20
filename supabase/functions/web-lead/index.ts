@@ -28,7 +28,7 @@ const RESEND_KEY = (Deno.env.get("RESEND_API_KEY") || "").trim();
 const RESEND_FROM = (Deno.env.get("RESEND_FROM") || "").trim();
 const googleClientId = (Deno.env.get("GOOGLE_OAUTH_CLIENT_ID") || "").trim();
 const googleClientSecret = (Deno.env.get("GOOGLE_OAUTH_CLIENT_SECRET") || "").trim();
-const ALLOWED_ORIGINS = [/^https:\/\/(www\.)?brightscalegroup\.com$/, /^http:\/\/localhost(:\d+)?$/, /^http:\/\/127\.0\.0\.1(:\d+)?$/];
+const ALLOWED_ORIGINS = [/^https:\/\/((www|remodeling)\.)?brightscalegroup\.com$/, /^http:\/\/localhost(:\d+)?$/, /^http:\/\/127\.0\.0\.1(:\d+)?$/];
 
 function corsFor(origin: string | null) {
   const ok = !!origin && ALLOWED_ORIGINS.some((r) => r.test(origin));

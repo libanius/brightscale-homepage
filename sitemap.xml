@@ -1,8 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.brightscalegroup.com/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.brightscalegroup.com/contact.html</loc><priority>0.8</priority></url>
-  <url><loc>https://www.brightscalegroup.com/privacy-policy.html</loc><priority>0.3</priority></url>
-  <url><loc>https://www.brightscalegroup.com/sms-terms.html</loc><priority>0.3</priority></url>
-  <url><loc>https://www.brightscalegroup.com/terms-of-service.html</loc><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://brightscalegroup.com/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brightscalegroup.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brightscalegroup.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brightscalegroup.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brightscalegroup.com/"/>
+  </url>
+  <url>
+    <loc>https://brightscalegroup.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brightscalegroup.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brightscalegroup.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brightscalegroup.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brightscalegroup.com/"/>
+  </url>
+  <url>
+    <loc>https://brightscalegroup.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brightscalegroup.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brightscalegroup.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brightscalegroup.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brightscalegroup.com/"/>
+  </url>
+  <url>
+    <loc>https://brightscalegroup.com/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brightscalegroup.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brightscalegroup.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brightscalegroup.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brightscalegroup.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://brightscalegroup.com/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brightscalegroup.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brightscalegroup.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brightscalegroup.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brightscalegroup.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://brightscalegroup.com/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://brightscalegroup.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brightscalegroup.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brightscalegroup.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brightscalegroup.com/privacy"/>
+  </url>
 </urlset>
