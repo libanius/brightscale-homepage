@@ -4,7 +4,7 @@
   --brand:#18c95f; --deep:#0b7a37; --tint:#dff7e9;
   --ground:#f5f5f5; --paper:#f7f6f2; --on-ink:#f5f5f5; --ink:#000;
   --line:#d6d6d6; --muted:#5b5b5b; --pale:var(--ground);
-  --blue:var(--brand); --blue-dark:var(--deep); --shadow:none;
+  --shadow:none;
   --grid:linear-gradient(#0000000a 1px,transparent 1px),linear-gradient(90deg,#0000000a 1px,transparent 1px);
 }
 body{background:var(--ground);font-family:Montserrat,Arial,sans-serif;font-weight:400}
@@ -150,7 +150,7 @@ h1 svg{display:none}
 .closing .btn:hover{background:var(--on-ink);color:var(--ink)}
 .foot-links,.foot-links a:last-child{color:var(--on-ink);border-color:var(--muted)}
 footer a:hover,footer .foot-links a:hover{color:var(--brand)}
-#demo .cs-demo{--cs-blue:var(--deep);--cs-ink:var(--ink);--cs-edge:var(--line)}
+#demo .cs-demo{--cs-accent:var(--deep);--cs-ink:var(--ink);--cs-edge:var(--line)}
 #demo .cs-demo :is(.cs-frame,.cs-views,button){border-radius:3px}
 #demo .cs-views{background:var(--ground)}
 #demo .cs-surfaces button[aria-pressed="true"]{background:var(--tint)}
