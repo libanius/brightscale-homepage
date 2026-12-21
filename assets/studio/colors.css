@@ -1,5 +1,5 @@
 .cs-demo {
-  --cs-blue: var(--blue, #2457f5);
+  --cs-accent: var(--deep, #0b7a37);
   --cs-ink: #101a34;
   --cs-edge: #dce2ef;
   container: color-studio / inline-size;
@@ -33,7 +33,7 @@
   inset: calc(50% - 15px);
   border-radius: 50%;
   border: 3px solid #d5dcec;
-  border-top-color: var(--cs-blue);
+  border-top-color: var(--cs-accent);
 }
 @media (prefers-reduced-motion: no-preference) {
   .cs-demo .cs-frame[aria-busy="true"]::after { animation: cs-load .8s linear infinite }
@@ -54,7 +54,7 @@
 }
 .cs-demo .cs-frame .cs-photo { clip-path: inset(0 calc(100% - var(--cs-pos)) 0 0) }
 .cs-demo .cs-frame input { cursor: ew-resize; opacity: 0; touch-action: pan-y; z-index: 2 }
-.cs-demo .cs-frame:has(input:focus-visible), .cs-demo button:focus-visible { outline: 3px solid var(--cs-blue); outline-offset: 4px }
+.cs-demo .cs-frame:has(input:focus-visible), .cs-demo button:focus-visible { outline: 3px solid var(--cs-accent); outline-offset: 4px }
 .cs-demo .cs-split {
   position: absolute;
   inset: 0;
@@ -127,7 +127,7 @@
   cursor: pointer;
   touch-action: manipulation;
 }
-.cs-demo button:hover { border-color: var(--cs-blue) }
+.cs-demo button:hover { border-color: var(--cs-accent) }
 .cs-demo .cs-views, .cs-demo .cs-surfaces, .cs-demo .cs-palette {
   display: grid;
   grid-auto-columns: minmax(0,1fr);
@@ -136,15 +136,15 @@
 }
 .cs-demo .cs-views { padding: 4px; background: #eff2f8; border-radius: 12px }
 .cs-demo .cs-views button { border: 0; background: transparent; min-height: 36px }
-.cs-demo .cs-views button[aria-pressed="true"] { background: var(--cs-blue); color: white }
-.cs-demo .cs-views button[aria-pressed="false"]:hover { color: var(--cs-blue) }
+.cs-demo .cs-views button[aria-pressed="true"] { background: var(--cs-accent); color: white }
+.cs-demo .cs-views button[aria-pressed="false"]:hover { color: var(--cs-accent) }
 .cs-demo .cs-caption { display: flex; justify-content: space-between; gap: 8px; font-weight: 650; margin-bottom: 8px }
-.cs-demo .cs-caption output { font-size: 13px; font-weight: 600; color: var(--cs-blue) }
+.cs-demo .cs-caption output { font-size: 13px; font-weight: 600; color: var(--cs-accent) }
 .cs-demo .cs-surfaces button { padding-inline: 2px; font-size: clamp(12px, 4cqi, 13px) }
-.cs-demo .cs-surfaces button[aria-pressed="true"] { background: #f0f5ff; border-color: var(--cs-blue); color: var(--cs-blue) }
+.cs-demo .cs-surfaces button[aria-pressed="true"] { background: var(--tint, #dff7e9); border-color: var(--cs-accent); color: var(--cs-accent) }
 .cs-demo .cs-palette { grid-auto-flow: row; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px }
 .cs-demo .cs-palette button { background: var(--cs-color); border: 1px solid #101a3415; font-size: 0; padding: 0; -webkit-tap-highlight-color: transparent }
-.cs-demo .cs-palette button:is(:hover,[aria-pressed="true"]) { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--cs-blue) }
+.cs-demo .cs-palette button:is(:hover,[aria-pressed="true"]) { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--cs-accent) }
 .cs-demo .cs-palette button[aria-pressed="true"]::after {
   content: "";
   width: 10px;
@@ -157,7 +157,7 @@
 }
 .cs-demo .cs-bottom { display: flex; align-items: center; gap: 14px; justify-content: space-between }
 .cs-demo .cs-bottom small { font-size: 12px; color: #525f77; font-weight: 400 }
-.cs-demo .cs-bottom .cs-reset { padding: 0; border: 0; color: var(--cs-blue); background: transparent }
+.cs-demo .cs-bottom .cs-reset { padding: 0; border: 0; color: var(--cs-accent); background: transparent }
 .cs-demo .cs-bottom .cs-reset:hover { text-decoration: underline }
 @container color-studio (min-width: 525px) and (max-width: 769px) {
   .cs-demo .cs-controls { grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: end; gap: 12px 20px }
