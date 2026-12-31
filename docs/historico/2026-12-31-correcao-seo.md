@@ -11,3 +11,5 @@ Passaram 4 testes de metadados e 6 testes de navegador, com rede externa bloquea
 Para desfazer, reverter somente os commits desta tarefa na homepage e republicar via main, e reverter o commit de código da operação. Repor o destino anterior do perfil apenas se necessário. Preservar histórico de sitemaps. Sem alteração no preço. Próxima ação é acompanhar revisão do perfil, rastreamento dos mapas e indexação da página de pintores. Bing depende do acesso existente do proprietário.
 
 Na verificação das variantes responsivas, faltava a miniatura de Remodeling em 896 px. Gerada a partir do original e incluída no commit complementar. Conferir todos os caminhos de srcset antes de encerrar.
+
+A conta comercial existente do Bing tinha o domínio cadastrado desde fevereiro sem verificação. Adicionada a meta tag pública de propriedade fornecida pelo próprio Bing. O download do XML não concluiu, utilizado o método HTML suportado. Não é credencial privada. Nenhuma permissão de Search Console foi concedida ao Bing. Novas páginas e mapa de nove URLs conferidos no domínio público.
