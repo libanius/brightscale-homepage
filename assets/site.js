@@ -57,10 +57,11 @@
     for (const preview of $$('.stage .mini')) {
       applyTheme(preview,t);
       const cover=$('.cover',preview);
-      cover.src=image(t.id);
+      cover.src=image(t.id).replace('images/','images/448/');
+      cover.srcset=[448,896].map(w=>image(t.id).replace('images/','images/'+w+'/')+' '+w+'w').join(', ');
       $('.slogan span',preview).textContent=t.line;
       $('.slogan em',preview).textContent=t.em;
-      $$('.projects img',preview).forEach((photo,index)=>photo.src=image(t.photos[index]));
+      $$('.projects img',preview).forEach((photo,index)=>photo.src=image(t.photos[index]).replace('images/','images/256/'));
       if (!reduce.matches) cover.animate([{opacity:.45,transform:'scale(1.04)'},{opacity:1,transform:'none'}], {duration:380,easing:'ease-out'});
     }
     applyTheme($('.paper-card'),t);

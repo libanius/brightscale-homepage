@@ -1,0 +1,14 @@
+#!/bin/sh
+# Mesmo controle no índice local e na comparação de commits.
+set -eu
+if [ "$#" -eq 0 ]; then set -- --cached; fi
+files=$(git diff --name-only --diff-filter=ACMRT "$@")
+[ -n "$files" ] || exit 0
+if printf '%s\n' "$files" | grep -Eq '(^|/)(\.env($|\.)|\.dev\.vars|outputs/|\.wrangler/|node_modules/)|\.(agekey|pem|p12|sqlite.*|sql\.backup)$|^(([^/]+/)*)(backup|dump|export)[^/]*\.sql$'; then
+  echo "Material privado ou gerado detectado. Revise os arquivos antes de prosseguir." >&2
+  exit 1
+fi
+if ! printf '%s\n' "$files" | grep -Eq '^docs/historico/.+\.md$'; then
+  echo "Inclua em docs/historico/ uma nota com mudança, validação, recuperação e próximo passo. Leia AGENTS.md." >&2
+  exit 1
+fi

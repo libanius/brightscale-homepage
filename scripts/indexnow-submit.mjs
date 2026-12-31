@@ -12,10 +12,15 @@ if (typeof fetch !== 'function') {
   process.exit(1);
 }
 
+if (urls.some(value=>{try {const u=new URL(value);return u.origin!=='https://brightscalegroup.com'||u.username||u.password||u.hash;}catch{return true}})) {
+  console.error('Use only canonical HTTPS URLs on brightscalegroup.com without fragments.');
+  process.exit(1);
+}
+
 const payload = {
-  host: 'www.brightscalegroup.com',
+  host: 'brightscalegroup.com',
   key: 'e46de8e1151a4a81ab249de2a57f89a8',
-  keyLocation: 'https://www.brightscalegroup.com/e46de8e1151a4a81ab249de2a57f89a8.txt',
+  keyLocation: 'https://brightscalegroup.com/e46de8e1151a4a81ab249de2a57f89a8.txt',
   urlList: urls,
 };
 
